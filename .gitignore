@@ -1,0 +1,14 @@
+# Power BI temporary/cache files
+*.tmp
+*.bak
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# DBeaver / local configs
+.metadata/
+.dbeaver/
+
